@@ -474,7 +474,7 @@ def segment_data(raw, event_keys, tmin, tmax, n_jobs=-1, baseline_time_window=No
     
     # Set default baseline correction window if not provided
     if baseline_time_window is None:
-        baseline_time_window = (None, None)
+        baseline_time_window = None 
     
     from apice.parameters import Filters_epochs
 
